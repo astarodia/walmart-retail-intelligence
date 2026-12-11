@@ -34,6 +34,26 @@ The case explores sales performance across ten stores in California, Texas and W
 | Commercial events | What differs on event dates? | 2012–2015. Compare observed volume with 3–4 earlier non-event days of the same weekday; six largest positive/negative ranks separately, with possible ties. Event panels may use different scales. |
 | Forecast & validation | Which baseline has the lowest validation error? | Validation and test metrics are explicitly separate, even without filters. The test curve displays the globally selected trailing-four-week baseline. State, store, category and horizon change the reported slice but do not reselect the winner. |
 
+## Dashboard previews
+
+The following screenshots show the four report pages in Power BI Desktop with the default filter context. Numerical separators reflect the local Desktop settings.
+
+### 01 · Commercial overview
+
+![Commercial overview — sales volume, estimated value and store growth](images/01-commercial-overview.png)
+
+### 02 · Assortment & concentration
+
+![Product mix — fixed SKU cohort, volume ranking and department concentration](images/02-product-mix.png)
+
+### 03 · Commercial events
+
+![Commercial events — observed sales against comparable non-event days](images/03-commercial-events.png)
+
+### 04 · Forecast & validation
+
+![Forecast and validation — validation and held-out test WAPE, forecast bias and observed versus predicted units](images/04-forecast-validation.png)
+
 ## Data architecture
 
 Four fact tables are kept at distinct grains; shared dimensions prevent accidental fact-to-fact joins.
