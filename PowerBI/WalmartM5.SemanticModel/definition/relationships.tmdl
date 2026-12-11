@@ -1,0 +1,44 @@
+relationship ff3dfcfa75d284b12bd7
+	fromColumn: Ventas.Store
+	toColumn: Tiendas.Store
+
+relationship e363e3d0eea10f9b46de
+	fromColumn: Ventas.Dept
+	toColumn: Departamentos.Dept
+
+relationship 7ca3db62679f0330d6f6
+	fromColumn: Ventas.Year
+	toColumn: Anios.Year
+
+relationship 57571d2a7672264a4717
+	fromColumn: Productos.Store
+	toColumn: Tiendas.Store
+
+relationship ffae740856217e8d73ce
+	fromColumn: Productos.Dept
+	toColumn: Departamentos.Dept
+
+relationship b95fd8845971eb97d6ac
+	fromColumn: Productos.Year
+	toColumn: Anios.Year
+
+relationship d4938e3b084e19eadb65
+	fromColumn: Eventos.Store
+	toColumn: Tiendas.Store
+
+relationship 79a629933087da3a2ec0
+	fromColumn: Eventos.Dept
+	toColumn: Departamentos.Dept
+
+relationship d39d66d899f4d1f20171
+	fromColumn: Eventos.Year
+	toColumn: Anios.Year
+
+relationship 97d7a5d5f9cfd7a2835e
+	fromColumn: Pronostico.Store
+	toColumn: Tiendas.Store
+
+relationship 723efc32e7cba2919f68
+	fromColumn: Pronostico.Dept
+	toColumn: Departamentos.Dept
+

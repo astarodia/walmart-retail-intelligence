@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b6483dbc50275a968d11",
+  "position": {
+    "x": 24,
+    "y": 78,
+    "z": 156,
+    "width": 1392,
+    "height": 39,
+    "tabOrder": 156
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "10 stores  •  3,049 original SKUs  •  Jan 2011 – May 2016 (partial endpoints)  •  Growth compares fixed full years",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "17px",
+                      "color": "#24687E"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

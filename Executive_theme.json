@@ -1,0 +1,35 @@
+{
+  "name": "Retail Executive",
+  "dataColors": [
+    "#247891",
+    "#153A59",
+    "#68A6B5",
+    "#D49A48",
+    "#73869D",
+    "#B35C5C",
+    "#3D8E75",
+    "#A2B8C6"
+  ],
+  "foreground": "#17324A",
+  "background": "#FFFFFF",
+  "tableAccent": "#247891",
+  "good": "#23846C",
+  "bad": "#B35C5C",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 16,
+      "color": "#17324A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#506579"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 25,
+      "color": "#17324A"
+    }
+  }
+}

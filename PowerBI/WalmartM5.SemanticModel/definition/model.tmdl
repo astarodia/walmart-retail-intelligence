@@ -1,0 +1,22 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Ventas", "Productos", "Eventos", "Pronostico", "Tiendas", "Departamentos", "Anios"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Ventas
+ref table Productos
+ref table Eventos
+ref table Pronostico
+ref table Tiendas
+ref table Departamentos
+ref table Anios
+

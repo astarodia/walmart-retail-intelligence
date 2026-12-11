@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1440,
+  "name": "46a61022c309cf45e3c4",
+  "displayName": "Commercial events"
+}

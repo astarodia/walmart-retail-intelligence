@@ -1,0 +1,45 @@
+{
+  "scope": "Embedded-data arithmetic only; not a Desktop or DAX test",
+  "table_rows": {
+    "Ventas": 4550,
+    "Productos": 1200,
+    "Eventos": 8120,
+    "Pronostico": 12600,
+    "Tiendas": 10,
+    "Departamentos": 7,
+    "Anios": 6
+  },
+  "units": 66927173,
+  "estimated_value_usd": 191577546.04,
+  "price_coverage": 1.0,
+  "2015_growth": 0.054319875298095344,
+  "units_2015": 13800811,
+  "cohort_units": 5541400,
+  "cohort_share_2014_15": 0.20607210991712452,
+  "forecast": {
+    "Test / 50/50 blend": {
+      "WAPE": 0.09574530263477628,
+      "bias": -0.07611853354659061
+    },
+    "Test / 52-week seasonal": {
+      "WAPE": 0.15910738831543217,
+      "bias": -0.13888365789226267
+    },
+    "Test / Trailing 4 weeks": {
+      "WAPE": 0.06948060806778703,
+      "bias": -0.013353409200918535
+    },
+    "Validation / 50/50 blend": {
+      "WAPE": 0.09614948251904833,
+      "bias": -0.04151969675544722
+    },
+    "Validation / 52-week seasonal": {
+      "WAPE": 0.15118752764756718,
+      "bias": -0.07074516964850941
+    },
+    "Validation / Trailing 4 weeks": {
+      "WAPE": 0.08509822176691761,
+      "bias": -0.01229422386238503
+    }
+  }
+}

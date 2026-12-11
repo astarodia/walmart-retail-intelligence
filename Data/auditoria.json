@@ -1,0 +1,20 @@
+{
+  "archive_sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5",
+  "start": "2011-01-29",
+  "end": "2016-05-22",
+  "days": 1941,
+  "products": 3049,
+  "stores": 10,
+  "product_store": 30490,
+  "cells": 59181090,
+  "units": 66927173,
+  "cents": 19157754604,
+  "positive_cells_no_price": 0,
+  "units_no_price": 0,
+  "weekly_full": 277,
+  "event_days": 116,
+  "year2015": [
+    13800811,
+    4241645661
+  ]
+}

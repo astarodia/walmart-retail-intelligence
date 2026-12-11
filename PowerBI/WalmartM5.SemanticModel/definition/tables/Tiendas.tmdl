@@ -1,0 +1,26 @@
+table Tiendas
+	lineageTag: cf61c197-e4cd-4379-8b6f-8f16939c3b48
+
+	column Store
+		dataType: string
+		lineageTag: 78faa87c-e478-4ea9-9168-5d25e7434e3b
+		summarizeBy: none
+		sourceColumn: Store
+
+	column State
+		dataType: string
+		lineageTag: 1c5077b2-f6db-4e8f-84a5-6bfa40ec6373
+		summarizeBy: none
+		sourceColumn: State
+
+	partition Tiendas = m
+		mode: import
+		source =
+				let
+				    Bloques = {"i45WcnaMN1TSAVJKsTpgnhEKzxiFZ4LghUSA9YVEwHhGKDxjBC/cE6wy3BPGM0LhGUN5sQA="},
+				    Filas = Json.Document(Binary.Decompress(Binary.FromText(Text.Combine(Bloques), BinaryEncoding.Base64), Compression.Deflate)),
+				    Tabla = Table.FromRows(Filas, {"Store", "State"}),
+				    Tipos = Table.TransformColumnTypes(Tabla, {{"Store", type text}, {"State", type text}}, "en-US")
+				in
+				    Tipos
+

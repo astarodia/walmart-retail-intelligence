@@ -1,0 +1,26 @@
+table Departamentos
+	lineageTag: 1415771c-7493-4f9d-8eae-41a9e8a36636
+
+	column Dept
+		dataType: string
+		lineageTag: 2654914e-8be6-4b32-9062-aa2578888b76
+		summarizeBy: none
+		sourceColumn: Dept
+
+	column Category
+		dataType: string
+		lineageTag: c68b85b4-f456-48c1-91e8-62a1f8761c8e
+		summarizeBy: none
+		sourceColumn: Category
+
+	partition Departamentos = m
+		mode: import
+		source =
+				let
+				    Bloques = {"i45WcvP3dwmON1TSUXLLz08pVorVgYkZYREzRhHz8A8NdvXw93EB6/fILy1OzcjPSUGTM8Ii5+Tk6RoM1ZWUlJlajCJuhCweCwA="},
+				    Filas = Json.Document(Binary.Decompress(Binary.FromText(Text.Combine(Bloques), BinaryEncoding.Base64), Compression.Deflate)),
+				    Tabla = Table.FromRows(Filas, {"Dept", "Category"}),
+				    Tipos = Table.TransformColumnTypes(Tabla, {{"Dept", type text}, {"Category", type text}}, "en-US")
+				in
+				    Tipos
+

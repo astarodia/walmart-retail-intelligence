@@ -1,0 +1,18 @@
+# Power BI local state
+**/.pbi/
+**/cache.abf
+**/localSettings.json
+**/editorSettings.json
+# Raw data and generated artifacts
+raw/
+*.pbix
+*.zip
+__pycache__/
+.venv/
+.env
+
+# Local pipeline outputs
+output/
+*.sqlite
+*.sqlite3
+*.db

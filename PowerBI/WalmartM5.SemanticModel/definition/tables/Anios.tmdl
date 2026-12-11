@@ -1,0 +1,20 @@
+table Anios
+	lineageTag: af5298e2-8812-4ff6-bef3-2343f4afc5f4
+
+	column Year
+		dataType: int64
+		lineageTag: e048bd0a-a900-469c-8bdb-e5656fdde469
+		summarizeBy: none
+		sourceColumn: Year
+
+	partition Anios = m
+		mode: import
+		source =
+				let
+				    Bloques = {"i442MjA0jNUBUUYQyhhCmUAoUwhlFhsLAA=="},
+				    Filas = Json.Document(Binary.Decompress(Binary.FromText(Text.Combine(Bloques), BinaryEncoding.Base64), Compression.Deflate)),
+				    Tabla = Table.FromRows(Filas, {"Year"}),
+				    Tipos = Table.TransformColumnTypes(Tabla, {{"Year", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
